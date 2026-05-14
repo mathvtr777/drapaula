@@ -156,7 +156,7 @@ export default function App() {
                 <span className="absolute bottom-0 left-0 w-full h-[1px] bg-[#c8a97e] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
               </button>
             ))}
-            <Button variant="primary" className="py-2.5 px-6 text-[13px]" onClick={() => window.open('https://wa.me/5500000000000', '_blank')}>
+            <Button variant="primary" className="py-2.5 px-6 text-[13px]" onClick={() => window.open('https://api.whatsapp.com/send/?phone=71992343137&text&type=phone_number&app_absent=0&utm_source=ig', '_blank')}>
               Agendar
             </Button>
           </div>
@@ -172,7 +172,7 @@ export default function App() {
             <button onClick={() => scrollTo('sobre')} className="text-lg font-medium">Sobre</button>
             <button onClick={() => scrollTo('tratamentos')} className="text-lg font-medium">Tratamentos</button>
             <button onClick={() => scrollTo('resultados')} className="text-lg font-medium">Resultados</button>
-            <Button variant="whatsapp" onClick={() => window.open('https://wa.me/5500000000000', '_blank')}>
+            <Button variant="whatsapp" onClick={() => window.open('https://api.whatsapp.com/send/?phone=71992343137&text&type=phone_number&app_absent=0&utm_source=ig', '_blank')}>
               Agendar pelo WhatsApp
             </Button>
           </div>
@@ -208,7 +208,7 @@ export default function App() {
               
               <Reveal delay={700}>
                 <div className="flex flex-col sm:flex-row gap-4 mb-16">
-                  <Button variant="whatsapp" className="px-10" onClick={() => window.open('https://wa.me/5500000000000', '_blank')}>
+                  <Button variant="whatsapp" className="px-10" onClick={() => window.open('https://api.whatsapp.com/send/?phone=71992343137&text&type=phone_number&app_absent=0&utm_source=ig', '_blank')}>
                     <MessageCircle size={20} className="animate-pulse" /> Agendar avaliação
                   </Button>
                   <Button variant="secondary" onClick={() => scrollTo('tratamentos')}>
@@ -346,7 +346,7 @@ export default function App() {
               </div>
               
               <Reveal delay={900}>
-                <Button variant="primary" className="w-full sm:w-auto" onClick={() => window.open('https://wa.me/5500000000000', '_blank')}>
+                <Button variant="primary" className="w-full sm:w-auto" onClick={() => window.open('https://api.whatsapp.com/send/?phone=71992343137&text&type=phone_number&app_absent=0&utm_source=ig', '_blank')}>
                    <MessageCircle size={18} /> Conversar por WhatsApp
                 </Button>
               </Reveal>
@@ -381,7 +381,7 @@ export default function App() {
                   </div>
                   <h3 className="text-xl font-serif mb-4 text-[#1a2744] group-hover:text-[#4a6fa5] transition-colors">{item.title}</h3>
                   <p className="text-sm text-[#4a5568] leading-relaxed font-light mb-6">{item.desc}</p>
-                  <button onClick={() => window.open('https://wa.me/5500000000000')} className="flex items-center gap-2 text-xs font-bold text-[#4a6fa5] hover:gap-4 transition-all uppercase tracking-widest group/btn">
+                  <button onClick={() => window.open('https://api.whatsapp.com/send/?phone=71992343137&text&type=phone_number&app_absent=0&utm_source=ig')} className="flex items-center gap-2 text-xs font-bold text-[#4a6fa5] hover:gap-4 transition-all uppercase tracking-widest group/btn">
                     Saber mais <ChevronRight size={14} className="group-hover/btn:translate-x-1 transition-transform" />
                   </button>
                 </div>
@@ -401,9 +401,9 @@ export default function App() {
           
           <div className="grid md:grid-cols-3 gap-8">
             {[
-              { title: "Lentes de Porcelana", sub: "Transformação completa", img: "/resultados/Snapinta.App_519571902_18140699026407077_8688393892480062735_n.jpg" },
-              { title: "Resinas + Clareamento", sub: "Harmonização do sorriso", img: "/resultados/Snapinta.App_526666488_18142129792407077_1782454279563780022_n.jpg" },
-              { title: "Plástica Gengival", sub: "Contorno perfeito", img: "/resultados/Snapinta.App_658330082_18168113791407077_8550875699723768380_n.jpg" }
+              { title: "Facetas de Resina", sub: "Transformação completa", img: "/resultados/Snapinta.App_519571902_18140699026407077_8688393892480062735_n.jpg" },
+              { title: "Facetas de Resina", sub: "Harmonização do sorriso", img: "/resultados/Snapinta.App_526666488_18142129792407077_1782454279563780022_n.jpg" },
+              { title: "Facetas de Resina", sub: "Contorno perfeito", img: "/resultados/Snapinta.App_658330082_18168113791407077_8550875699723768380_n.jpg" }
             ].map((item, idx) => (
               <Reveal key={idx} delay={idx * 200}>
                 <div className="group rounded-[2rem] overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-700 bg-white">
@@ -566,7 +566,7 @@ export default function App() {
               Dê o primeiro passo em direção ao sorriso que você sempre quis. Agende sua avaliação e descubra o tratamento ideal para você — com cuidado e segurança.
             </p>
             
-            <Button variant="whatsapp" className="mx-auto text-lg py-5 px-12 group" onClick={() => window.open('https://wa.me/5500000000000', '_blank')}>
+            <Button variant="whatsapp" className="mx-auto text-lg py-5 px-12 group" onClick={() => window.open('https://api.whatsapp.com/send/?phone=71992343137&text&type=phone_number&app_absent=0&utm_source=ig', '_blank')}>
               <MessageCircle size={24} className="group-hover:scale-125 transition-transform" /> Agendar minha avaliação
             </Button>
           </Reveal>
@@ -615,7 +615,7 @@ export default function App() {
               <h4 className="text-[11px] font-bold uppercase tracking-[2px] text-white/20 mb-8">Navegação</h4>
               <ul className="text-sm flex flex-col gap-4 text-white/50">
                 {['Sobre', 'Resultados', 'Depoimentos', 'Consultório', 'Agendar'].map((item) => (
-                  <li key={item} onClick={() => item === 'Agendar' ? window.open('https://wa.me/5500000000000') : scrollTo(item.toLowerCase())} className="hover:text-white cursor-pointer transition-colors w-fit">{item}</li>
+                  <li key={item} onClick={() => item === 'Agendar' ? window.open('https://api.whatsapp.com/send/?phone=71992343137&text&type=phone_number&app_absent=0&utm_source=ig') : scrollTo(item.toLowerCase())} className="hover:text-white cursor-pointer transition-colors w-fit">{item}</li>
                 ))}
               </ul>
             </div>
